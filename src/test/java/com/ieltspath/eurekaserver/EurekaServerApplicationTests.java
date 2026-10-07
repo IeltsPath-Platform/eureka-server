@@ -1,4 +1,4 @@
-package com.group01.eurekaserver;
+package com.ieltspath.eurekaserver;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
