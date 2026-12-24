@@ -31,3 +31,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Secrets never enter the repository.
+.env
+secrets/
+*.pem
+*.key
+*.p12
+*.jks

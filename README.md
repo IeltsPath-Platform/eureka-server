@@ -1,5 +1,7 @@
 # Eureka Server
 
+Repo này được gắn vào [backend](https://github.com/hieult-dev/backend) bằng git submodule, tại `infra/eureka-server`. POM cha và thư viện dùng chung nằm ở backend, nên build và test chạy từ thư mục gốc của backend.
+
 `eureka-server` là service registry của hệ thống. Các service đăng ký vào Eureka để gateway có thể tìm và định tuyến request mà không cần hardcode host/port.
 
 ## Vai trò
