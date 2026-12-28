@@ -1,8 +1,10 @@
-server:
-  port: 8761
-
+# Bootstrap only; runtime settings are in Config Repo: eureka-server.yaml.
 spring:
   application:
     name: eureka-server
   config:
     import: optional:configserver:${SPRING_CLOUD_CONFIG_URI:http://localhost:8888}
+  cloud:
+    config:
+      # The registry's runtime port and peer settings come from Config Server.
+      fail-fast: true
